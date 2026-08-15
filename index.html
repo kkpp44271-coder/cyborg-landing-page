@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBERNECTICS // Next-Gen Human Augmentation</title>
+  <style>
+    :root {
+      --bg: #070709;
+      --card-bg: rgba(18, 20, 29, 0.6);
+      --cyan: #00f0ff;
+      --purple: #7000ff;
+      --text: #e2e8f0;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(112, 0, 255, 0.15), transparent 70%),
+        linear-gradient(to bottom, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 40px 40px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 8%;
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: var(--cyan);
+      text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 2rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--cyan);
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 5%;
+    }
+
+    .hero-tag {
+      border: 1px solid var(--cyan);
+      padding: 0.3rem 1rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      color: var(--cyan);
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      line-height: 1.1;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, #fff 30%, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      color: #000;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
+      border: none;
+      clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.6);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 5rem 8%;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(8px);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+    }
+
+    .card h3 {
+      color: var(--cyan);
+      margin-bottom: 1rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">CYBERNECTICS //</div>
+    <nav>
+      <a href="#augments">Augments</a>
+      <a href="#specs">Neural-Link</a>
+      <a href="#contact">Access</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="hero-tag">SYSTEM ONLINE v4.02</span>
+    <h1>Transcending Biological Limitations</h1>
+    <p>Seamlessly integrate high-performance neural interfaces and synthetic bio-enhancements built for the next era of human evolution.</p>
+    <button class="btn-primary">INITIALIZE LINK</button>
+  </section>
+
+  <section class="features" id="augments">
+    <div class="card">
+      <h3>Neural Latency 0.1ms</h3>
+      <p>Direct optic-fiber synaptic links ensuring sub-millisecond response rates across all peripheral systems.</p>
+    </div>
+    <div class="card">
+      <h3>Sub-Dermal Armor</h3>
+      <p>Flexible liquid-mesh alloy engineered to absorb kinetic energy without hindering kinetic movement.</p>
+    </div>
+    <div class="card">
+      <h3>Augmented HUD Vision</h3>
+      <p>Real-time environment thermal scanning, predictive telemetry, and spectrum filtering built directly into optical implants.</p>
+    </div>
+  </section>
+
+</body>
+</html>
